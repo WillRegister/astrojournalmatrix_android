@@ -1,0 +1,13 @@
+{
+  "name": "astro-journal-matrix",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build:web": "esbuild src/app.js --bundle --format=iife --target=es2020 --outfile=dist/app.js && cp src/styles.css dist/styles.css",
+    "build:android": "npm run build:web && cp dist/app.js android/app/src/main/assets/app/src/app.js && cp dist/styles.css android/app/src/main/assets/app/src/styles.css"
+  },
+  "dependencies": {
+    "astronomia": "^4.2.0",
+    "esbuild": "^0.28.0"
+  }
+}
